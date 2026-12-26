@@ -29,7 +29,7 @@
 
 ## 🐱 About Me
 
-<em>✏️ A sentence about you and what you do.</em>
+<em>✏️ A curious developer in the run</em>
 
 ---
 
